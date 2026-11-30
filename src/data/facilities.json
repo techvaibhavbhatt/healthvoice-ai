@@ -1,0 +1,98 @@
+[
+  {
+    "id": "phc-mohanlalganj",
+    "name": "PHC Mohanlalganj",
+    "type": "PHC",
+    "villageArea": "Mohanlalganj Block, Lucknow, UP",
+    "distanceKm": 8.0,
+    "openHours": "8:00 AM - 2:00 PM (Mon-Sat)",
+    "emergency24x7": false,
+    "hasAmbulance": false,
+    "lat": 26.6805,
+    "lng": 80.9852
+  },
+  {
+    "id": "chc-mohanlalganj",
+    "name": "CHC Mohanlalganj",
+    "type": "CHC",
+    "villageArea": "Raebareli Road, Mohanlalganj, UP",
+    "distanceKm": 9.4,
+    "openHours": "Open 24 Hours (Emergency)",
+    "emergency24x7": true,
+    "hasAmbulance": true,
+    "lat": 26.6741,
+    "lng": 80.9896
+  },
+  {
+    "id": "phc-goshainganj",
+    "name": "PHC Goshainganj",
+    "type": "PHC",
+    "villageArea": "Goshainganj, Lucknow, UP",
+    "distanceKm": 12.6,
+    "openHours": "8:00 AM - 4:00 PM (Mon-Sat)",
+    "emergency24x7": false,
+    "hasAmbulance": false,
+    "lat": 26.7689,
+    "lng": 81.1065
+  },
+  {
+    "id": "chc-sarojini-nagar",
+    "name": "CHC Sarojini Nagar",
+    "type": "CHC",
+    "villageArea": "Kanpur Road, Sarojini Nagar, UP",
+    "distanceKm": 14.2,
+    "openHours": "Open 24 Hours (Emergency)",
+    "emergency24x7": true,
+    "hasAmbulance": true,
+    "lat": 26.7544,
+    "lng": 80.8698
+  },
+  {
+    "id": "phc-kakori",
+    "name": "PHC Kakori",
+    "type": "PHC",
+    "villageArea": "Kakori Town, Lucknow, UP",
+    "distanceKm": 17.5,
+    "openHours": "8:00 AM - 2:00 PM (Mon-Sat)",
+    "emergency24x7": false,
+    "hasAmbulance": false,
+    "lat": 26.8768,
+    "lng": 80.7931
+  },
+  {
+    "id": "chc-chinhat",
+    "name": "CHC Chinhat",
+    "type": "CHC",
+    "villageArea": "Ayodhya Road, Chinhat, UP",
+    "distanceKm": 19.8,
+    "openHours": "Open 24 Hours (Emergency)",
+    "emergency24x7": true,
+    "hasAmbulance": true,
+    "lat": 26.8797,
+    "lng": 81.0454
+  },
+  {
+    "id": "phc-bkt",
+    "name": "PHC Bakshi Ka Talab",
+    "type": "PHC",
+    "villageArea": "Sitapur Road, BKT, Lucknow, UP",
+    "distanceKm": 23.1,
+    "openHours": "8:00 AM - 2:00 PM (Mon-Sat)",
+    "emergency24x7": false,
+    "hasAmbulance": false,
+    "lat": 26.9936,
+    "lng": 80.9317
+  },
+  {
+    "id": "chc-malihabad",
+    "name": "CHC Malihabad",
+    "type": "CHC",
+    "villageArea": "Hardoi Road, Malihabad, UP",
+    "distanceKm": 27.4,
+    "openHours": "Open 24 Hours (Emergency)",
+    "emergency24x7": true,
+    "hasAmbulance": true,
+    "lat": 26.9195,
+    "lng": 80.7082
+  }
+]

@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+    background-color: #f3faf6;
+    color: #0e2419;
+  }
+
+  button {
+    touch-action: manipulation;
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.96);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+}
+
+.animate-mic-ring {
+  animation: pulseRing 1.8s cubic-bezier(0.2, 0.8, 0.4, 1) infinite;
+}
+
+.animate-mic-ring-delay {
+  animation: pulseRing 1.8s cubic-bezier(0.2, 0.8, 0.4, 1) 0.6s infinite;
+}
